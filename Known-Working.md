@@ -16,6 +16,7 @@ M Track
 5112 Uncoupler  
 
 
+
 K Track
 
 C Track
@@ -23,23 +24,23 @@ C Track
 
 Signals
 
-7036  
-7037  
-7038  
-7039  
-7040  
-7041  
-7042  
+7036  Warning Signal  
+7037  Warning Signal  
+7038  Warning Signal  
+7039  Home Signal  
+7040  Home Signal  
+7041  Home Signal  
+7042  Yard Signal  
 
 
 ### Minitrix
 
 Point/Turnouts
 
-14534  
-14535  
-14934  
-14935  
-14960  
-14968  
+14534  Left turnout mechanism  
+14535  Right turnout mechanism  
+14934  Left turnout mechanism  
+14935  Right turnout mechanism  
+14960  Double slip  
+14968  Double slip  
 
