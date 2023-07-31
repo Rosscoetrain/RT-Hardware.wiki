@@ -6,13 +6,15 @@ Points/Turnouts
 
 M Track
 
-5117  
-5128  
-5137  
-5140  
-5202  
-5207  
-5214  
+5117  Turnout  
+5128  Double slip switch  
+5137  Turnout  
+5140  Curved Turnout  
+5202  Turnout  
+5207  Double slip switch  
+5214  Three way trunout  
+5112 Uncoupler  
+
 
 K Track
 
@@ -32,4 +34,12 @@ Signals
 
 ### Minitrix
 
+Point/Turnouts
+
+14534  
+14535  
+14934  
+14935  
+14960  
+14968  
 
