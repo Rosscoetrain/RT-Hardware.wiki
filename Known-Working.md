@@ -4,6 +4,8 @@ These points turnouts signals are know to work with the RT Pulse 8 decoder.
 
 Points/Turnouts
 
+M Track
+
 5117  
 5128  
 5137  
@@ -11,6 +13,11 @@ Points/Turnouts
 5202  
 5207  
 5214  
+
+K Track
+
+C Track
+
 
 Signals
 
